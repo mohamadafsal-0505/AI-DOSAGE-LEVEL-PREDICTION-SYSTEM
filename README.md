@@ -8,10 +8,10 @@
 
 ## 📋 Overview
 
-A comprehensive web application that predicts accurate anesthesia dosages for surgical patients using AI and evidence-based medical algorithms. The system integrates patient demographics, medical history, and clinical parameters to provide personalized anesthesia recommendations with comprehensive safety warnings.
+A comprehensive web application that predicts anesthesia dosages for surgical patients using AI and evidence-based medical algorithms. The system integrates patient demographics, medical history, and clinical parameters to provide personalized anesthesia recommendations with comprehensive safety warnings.
 
 ### 🎯 Key Objectives
-- ✅ Predict accurate anesthesia dosages based on patient factors
+- ✅ Predict anesthesia dosages based on patient factors
 - ✅ Reduce medication errors and improve patient safety
 - ✅ Support clinical decision-making with evidence-based recommendations
 - ✅ Generate comprehensive clinical warnings and alerts
